@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>성경읽기 플래너</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>성경읽기 플래너</h1>
+      <p id="todayLabel"></p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>오늘 읽기</h2>
+        <p><strong>메인 본문:</strong> <span id="todayMain"></span></p>
+        <p><strong>잠언:</strong> <span id="todayProverb"></span></p>
+        <div class="actions">
+          <button id="checkMain">메인 본문 읽음</button>
+          <button id="checkProverb">잠언 읽음</button>
+          <button id="checkAll">오늘 전체 완료</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>진행 현황</h2>
+        <ul>
+          <li>완료 일수: <span id="completedDays"></span></li>
+          <li>진행률: <span id="progressRate"></span></li>
+          <li>연속 기록(streak): <span id="streak"></span></li>
+          <li>현재 기준 진도: <span id="currentReading"></span></li>
+          <li>다음 시작 범위: <span id="nextReading"></span></li>
+          <li>밀린 일수: <span id="overdueDays"></span></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>기록 (최근 30일)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>날짜</th>
+              <th>메인</th>
+              <th>잠언</th>
+              <th>전체</th>
+            </tr>
+          </thead>
+          <tbody id="recordTable"></tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>설정</h2>
+        <label>
+          시작일
+          <input type="date" id="startDate" />
+        </label>
+        <label>
+          목표 종료일
+          <input type="date" id="targetEndDate" />
+        </label>
+        <label>
+          복구 모드
+          <input type="checkbox" id="recoveryMode" />
+        </label>
+        <div class="actions">
+          <button id="saveSettings">설정 저장</button>
+          <button id="resetData" class="danger">데이터 초기화</button>
+        </div>
+      </section>
+
+      <section class="card" id="recoverySection">
+        <h2>복구 모드</h2>
+        <p id="recoverySummary"></p>
+        <ul id="recoveryList"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

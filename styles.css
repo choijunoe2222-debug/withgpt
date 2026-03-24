@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  max-width: 900px;
+  margin-inline: auto;
+  background: #f5f6f8;
+}
+
+header {
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  background: #2446ff;
+  color: white;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #c33939;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border-bottom: 1px solid #ececec;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+input[type='date'] {
+  margin-left: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #111216;
+    color: #e9e9ee;
+  }
+
+  .card {
+    background: #1a1c22;
+    box-shadow: none;
+  }
+
+  th,
+  td {
+    border-bottom-color: #30333b;
+  }
+}
